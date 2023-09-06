@@ -1,5 +1,5 @@
 
-![LANDINGPAGE drawio](https://github.com/thomasyuan478/RecipeShare/assets/130687121/336f2fe5-a59a-488e-b672-536206e3dda4)
+![Landing Page Final drawio](https://github.com/thomasyuan478/RecipeShare/assets/130687121/fa54707f-3726-4538-b440-bbb771c3a259)
 
 
 CREATE RECIPE
