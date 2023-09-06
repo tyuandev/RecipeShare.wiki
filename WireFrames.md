@@ -1,2 +1,2 @@
-![Landing Page Update drawio](https://github.com/thomasyuan478/NYRecipes/assets/130687121/82d4f1d4-a3a8-42aa-b8b6-cd8b1fcde9f4)
-![Details Page Update drawio](https://github.com/thomasyuan478/NYRecipes/assets/130687121/943e3152-609e-403d-a92c-b67c71596318)
+![Landing Page Wiki drawio](https://github.com/thomasyuan478/NYRecipes/assets/130687121/19b5189d-3739-488e-8b8b-b61269dafdbc)
+![Details Page  drawio](https://github.com/thomasyuan478/NYRecipes/assets/130687121/ba155585-4004-4e91-8f3a-dc48bf9b99b9)
